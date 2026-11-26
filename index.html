@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Retinol Starter Picks</title>
+<meta name="description" content="Retinol doesn't use up your skin's renewal. A slow start plan with low-strength retinol picks, when to move up, and what to know first.">
+<meta property="og:title" content="Retinol Starter Picks">
+<meta property="og:description" content="Retinol doesn't use up your skin's renewal. A slow start plan with low-strength retinol picks, when to move up, and what to know first.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+  /* iOS inset-grouped layout: large title, segmented control for the 3 stages, grouped lists. */
+  :root {
+    --bg: #f2f2f7;
+    --cell: #ffffff;
+    --label: #000000;
+    --label2: rgba(60, 60, 67, 0.6);
+    --label3: rgba(60, 60, 67, 0.3);
+    --sep: rgba(60, 60, 67, 0.29);
+    --fill: rgba(120, 120, 128, 0.12);
+    --press: #e5e5ea;
+    --tint: #007aff;
+    --tint-fill: rgba(0, 122, 255, 0.12);
+    --red: #ff3b30;
+    --bar: rgba(242, 242, 247, 0.8);
+    --thumb: #ffffff;
+    --tan-1: #f3dccb;
+    --tan-2: #e6b496;
+    --sage: #cfdcc2;
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000; --cell: #1c1c1e; --label: #ffffff; --label2: rgba(235, 235, 245, 0.6);
+      --label3: rgba(235, 235, 245, 0.3); --sep: rgba(84, 84, 88, 0.65); --fill: rgba(118, 118, 128, 0.24);
+      --press: #2c2c2e; --tint: #0a84ff; --tint-fill: rgba(10, 132, 255, 0.18); --red: #ff453a;
+      --bar: rgba(22, 22, 24, 0.78); --thumb: #636366; --tan-1: #e9cdb9; --tan-2: #d9a688;
+      --sage: #a9bb98; color-scheme: dark;
+    }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--label); font-family: var(--font); font-size: 17px; line-height: 1.35; letter-spacing: -0.01em; }
+  a { color: var(--tint); text-decoration: none; }
+  p { margin: 0; }
+  :focus-visible { outline: 3px solid var(--tint); outline-offset: 2px; border-radius: 8px; }
+
+  /* nav bar: small title fades in once the large title scrolls away */
+  .navbar {
+    position: sticky; top: 0; z-index: 20;
+    padding: calc(env(safe-area-inset-top, 0px) + 10px) max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
+    text-align: center; font-weight: 600; font-size: 17px;
+    background: transparent; border-bottom: 0.5px solid transparent;
+    transition: background-color .2s, border-color .2s;
+  }
+  .navbar span { opacity: 0; transition: opacity .2s; }
+  .navbar.scrolled { background: var(--bar); border-bottom-color: var(--sep); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
+  .navbar.scrolled span { opacity: 1; }
+
+  .page { max-width: 680px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 48px); }
+  .large { padding: 0 4px 6px; }
+  .large h1 { margin: 0; font-size: 34px; line-height: 41px; font-weight: 700; letter-spacing: 0.01em; }
+  .large p { margin-top: 6px; color: var(--label2); font-size: 15px; line-height: 20px; }
+
+  /* grouped sections */
+  .section { margin-top: 28px; }
+  .header { padding: 0 16px 7px; font-size: 13px; line-height: 18px; text-transform: uppercase; color: var(--label2); letter-spacing: 0; }
+  .footer { padding: 7px 16px 0; font-size: 13px; line-height: 18px; color: var(--label2); }
+  .group { background: var(--cell); border-radius: 12px; overflow: hidden; }
+  .row { position: relative; display: flex; align-items: center; gap: 12px; padding: 11px 16px; min-height: 44px; }
+  .row + .row::before { content: ""; position: absolute; top: 0; right: 0; left: var(--inset, 16px); border-top: 0.5px solid var(--sep); }
+  .row .body { flex: 1; min-width: 0; }
+  .row .title { font-size: 17px; line-height: 22px; }
+  .row .sub { font-size: 15px; line-height: 20px; color: var(--label2); margin-top: 2px; }
+  .row .value { color: var(--label2); font-size: 17px; white-space: nowrap; }
+  .caption { font-size: 12px; line-height: 16px; color: var(--label2); text-transform: uppercase; letter-spacing: 0.02em; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 13px; letter-spacing: 0; }
+
+  /* app-icon style tiles */
+  .tile { flex: none; width: 52px; height: 52px; border-radius: 12px; display: grid; place-items: center; background: var(--fill); }
+  .tile.sm { width: 30px; height: 30px; border-radius: 7px; }
+  .tile svg { display: block; }
+
+  /* segmented control */
+  .seg { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); background: var(--fill); border-radius: 9px; padding: 2px; }
+  .seg button { position: relative; z-index: 1; appearance: none; border: 0; background: none; font: inherit; font-size: 13px; line-height: 18px; font-weight: 500; color: var(--label); padding: 6px 4px; border-radius: 7px; cursor: pointer; }
+  .seg button[aria-selected="true"] { font-weight: 600; }
+  .seg .thumb { position: absolute; z-index: 0; top: 2px; bottom: 2px; left: 2px; width: calc((100% - 4px) / 3); border-radius: 7px; background: var(--thumb); box-shadow: 0 3px 8px rgba(0,0,0,.12), 0 3px 1px rgba(0,0,0,.04); transition: transform .28s cubic-bezier(.3,.7,.2,1); }
+
+  /* stage hero card */
+  .stage-hero { display: flex; gap: 14px; align-items: center; padding: 16px; }
+  .stage-hero .tile { width: 64px; height: 64px; border-radius: 14px; }
+  .stage-hero h2 { margin: 0; font-size: 22px; line-height: 28px; font-weight: 700; }
+  .chip { display: inline-block; margin-top: 4px; font-size: 13px; line-height: 18px; color: var(--label2); }
+
+  /* product rows */
+  .product { --inset: 80px; align-items: flex-start; padding-top: 12px; padding-bottom: 12px; }
+  .product .brand { font-size: 12px; line-height: 16px; color: var(--label2); text-transform: uppercase; letter-spacing: 0.02em; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .product .name { font-size: 16px; line-height: 21px; font-weight: 600; margin-top: 1px; }
+  .product .sub { font-size: 14px; line-height: 19px; }
+  .badge { color: var(--tint); font-weight: 600; text-transform: none; letter-spacing: 0; font-size: 12px; }
+  .get { flex: none; align-self: center; display: inline-block; min-width: 68px; text-align: center; padding: 6px 14px; border-radius: 999px; background: var(--tint-fill); color: var(--tint); font-size: 15px; font-weight: 700; letter-spacing: 0; }
+  .get:active { opacity: .55; }
+
+  /* routine */
+  .dots { display: flex; gap: 5px; }
+  .dots i { width: 13px; height: 13px; border-radius: 50%; background: var(--fill); display: block; }
+  .dots i.on { background: var(--tint); }
+  .num { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--tint); color: #fff; font-size: 14px; font-weight: 600; display: grid; place-items: center; }
+  .steps .row { --inset: 54px; }
+
+  /* disclosure rows */
+  details { position: relative; }
+  details + details::before { content: ""; position: absolute; top: 0; right: 0; left: 54px; border-top: 0.5px solid var(--sep); }
+  summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 11px 16px; min-height: 44px; }
+  summary::-webkit-details-marker { display: none; }
+  summary:active { background: var(--press); }
+  summary .title { flex: 1; }
+  .chev { width: 8px; height: 14px; color: var(--label3); transition: transform .2s; flex: none; }
+  details[open] .chev { transform: rotate(90deg); }
+  details .more { padding: 0 16px 14px 58px; color: var(--label2); font-size: 15px; line-height: 21px; }
+
+  .warn-title { color: var(--red); font-weight: 600; }
+  .legal { margin-top: 28px; padding: 0 16px; font-size: 12px; line-height: 17px; color: var(--label2); }
+
+  [data-stage-panel][hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { .seg .thumb, .navbar, .navbar span, .chev { transition: none; } }
+</style>
+</head>
+<header class="navbar" id="navbar"><span>Retinol Starter Picks</span></header>
+<main class="page">
+  <div class="large" id="large-title">
+    <h1>Retinol Starter Picks</h1>
+    <p>From the reel: retinol doesn't use up your skin's renewal, but it's strong. Start low, for a reason, and build up slowly.</p>
+  </div>
+
+  <section class="section" aria-labelledby="h-why">
+    <div class="header" id="h-why">What the reel showed</div>
+    <div class="group">
+      <div class="row" style="--inset: 58px"><span class="tile sm" style="background: #8fa97a"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="#fff" fill-opacity=".9"/><circle cx="8" cy="8" r="2.5" fill="#8fa97a"/></svg></span>
+        <div class="body"><div class="title">Renewal isn't a bank account</div><div class="sub">Stem cells at the base of your skin keep making new cells</div></div></div>
+      <div class="row" style="--inset: 58px"><span class="tile sm" style="background: #e6b496"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 12 L6 7 L9 9 L14 3" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="body"><div class="title">More new collagen</div><div class="sub">2-year study: tretinoin raised a new-collagen marker vs placebo</div></div></div>
+      <div class="row" style="--inset: 58px"><span class="tile sm" style="background: #b5655a"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="7" width="12" height="3" rx="1.5" fill="#fff"/></svg></span>
+        <div class="body"><div class="title">But it's strong</div><div class="sub">Tretinoin is a prescription, much stronger than retinol</div></div><span class="value">Start low</span></div>
+    </div>
+    <p class="footer">Study: Kang S et al., Am J Clin Dermatol 2005 (204 people, tretinoin 0.05% cream, up to 2 years). Irritation was also more common, which is why you start low.</p>
+  </section>
+
+  <section class="section" aria-labelledby="h-stage">
+    <div class="header" id="h-stage">Your start plan</div>
+    <div class="seg" role="tablist" aria-label="Stage">
+      <span class="thumb" id="seg-thumb"></span>
+      <button role="tab" id="tab-1" aria-controls="stage-1" aria-selected="true" data-stage="1">Start</button>
+      <button role="tab" id="tab-2" aria-controls="stage-2" aria-selected="false" data-stage="2">Build</button>
+      <button role="tab" id="tab-3" aria-controls="stage-3" aria-selected="false" data-stage="3">Ready</button>
+    </div>
+
+    <!-- START -->
+    <div id="stage-1" role="tabpanel" aria-labelledby="tab-1" data-stage-panel="1">
+      <div class="section" style="margin-top: 16px">
+        <div class="group">
+          <div class="stage-hero">
+            <span class="tile" style="background: var(--sage)"><svg width="30" height="36" viewBox="0 0 30 36" aria-hidden="true"><path d="M15 2 C8 12 4 17 4 23 a11 11 0 0 0 22 0 C26 17 22 12 15 2 Z" fill="#fff" fill-opacity=".9"/></svg></span>
+            <div><h2>Start low</h2><span class="chip">Weeks 1-2 · 2 nights a week</span></div>
+          </div>
+          <div class="row"><div class="body"><div class="caption">This is you if</div><div class="title" style="font-size:16px; margin-top:2px">You've never used retinol and you have a reason: breakouts, pores or post-acne marks.</div></div></div>
+          <div class="row"><div class="body"><div class="caption">How to use</div><div class="title" style="font-size:16px; margin-top:2px">At night on dry skin, a pea-sized amount for the whole face. Moisturizer after. Skip the eye corners and the sides of the nose.</div></div></div>
+          <div class="row"><div class="body"><div class="caption">Move up when</div><div class="title" style="font-size:16px; margin-top:2px">Two weeks with no stinging, redness or peeling that lasts.</div></div></div>
+        </div>
+      </div>
+      <div class="section" style="margin-top: 22px">
+        <div class="header">Low-strength retinols</div>
+        <div class="group">
+          <div class="row product">
+            <span class="tile" style="background: var(--sage)"><svg width="20" height="34" viewBox="0 0 20 34" aria-hidden="true"><rect x="7" y="0" width="6" height="9" rx="2" fill="#2b2b2b"/><rect x="3" y="8" width="14" height="26" rx="3" fill="#fff" fill-opacity=".92"/><rect x="5" y="18" width="10" height="2" fill="#2b2b2b"/></svg></span>
+            <div class="body"><div class="brand">The Ordinary</div><div class="name">Retinol 0.2% in Squalane</div><div class="sub">A low, water-free retinol in squalane, which softens the dryness.</div></div>
+            <a class="get" href="https://www.amazon.com/dp/B077DWJ4H5" target="_blank" rel="noopener" aria-label="View The Ordinary Retinol 0.2% in Squalane on Amazon">View</a>
+          </div>
+          <div class="row product">
+            <span class="tile" style="background: var(--sage)"><svg width="20" height="34" viewBox="0 0 20 34" aria-hidden="true"><rect x="7" y="0" width="6" height="9" rx="2" fill="#4a7bb7"/><rect x="3" y="8" width="14" height="26" rx="3" fill="#fff" fill-opacity=".92"/><rect x="3" y="20" width="14" height="3" fill="#4a7bb7" fill-opacity=".8"/></svg></span>
+            <div class="body"><div class="brand">CeraVe</div><div class="name">Resurfacing Retinol Serum</div><div class="sub">Encapsulated retinol with niacinamide and ceramides, for post-acne marks and pores. Fragrance-free, non-comedogenic.</div></div>
+            <a class="get" href="https://www.amazon.com/dp/B07VWSN95S" target="_blank" rel="noopener" aria-label="View CeraVe Resurfacing Retinol Serum on Amazon">View</a>
+          </div>
+          <div class="row product">
+            <span class="tile" style="background: var(--sage)"><svg width="20" height="34" viewBox="0 0 20 34" aria-hidden="true"><rect x="6" y="0" width="8" height="8" rx="2" fill="#4a7bb7"/><rect x="2" y="8" width="16" height="26" rx="4" fill="#fff" fill-opacity=".92"/><rect x="2" y="20" width="16" height="3" fill="#4a7bb7" fill-opacity=".8"/></svg></span>
+            <div class="body"><div class="brand">CeraVe</div><div class="name">PM Facial Moisturizing Lotion</div><div class="sub">The moisturizer to put on after. Light, oil-free, with ceramides.</div></div>
+            <a class="get" href="https://www.amazon.com/dp/B00365DABC" target="_blank" rel="noopener" aria-label="View CeraVe PM Facial Moisturizing Lotion on Amazon">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BUILD -->
+    <div id="stage-2" role="tabpanel" aria-labelledby="tab-2" data-stage-panel="2">
+      <div class="section" style="margin-top: 16px">
+        <div class="group">
+          <div class="stage-hero">
+            <span class="tile" style="background: var(--tan-2)"><svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><rect x="3" y="20" width="7" height="8" rx="2" fill="#fff"/><rect x="13" y="13" width="7" height="15" rx="2" fill="#fff"/><rect x="23" y="5" width="7" height="23" rx="2" fill="#fff"/></svg></span>
+            <div><h2>Build up</h2><span class="chip">Weeks 3-8 · every other night</span></div>
+          </div>
+          <div class="row"><div class="body"><div class="caption">This is you if</div><div class="title" style="font-size:16px; margin-top:2px">Your skin handled two nights a week without lasting redness or peeling.</div></div></div>
+          <div class="row"><div class="body"><div class="caption">How to use</div><div class="title" style="font-size:16px; margin-top:2px">Every other night, then nightly if your skin stays calm. Sunscreen every morning, because retinol makes skin more sun-sensitive.</div></div></div>
+          <div class="row"><div class="body"><div class="caption">Move up when</div><div class="title" style="font-size:16px; margin-top:2px">About three months of nightly use with calm skin.</div></div></div>
+        </div>
+      </div>
+      <div class="section" style="margin-top: 22px">
+        <div class="header">Next step + daily SPF</div>
+        <div class="group">
+          <div class="row product">
+            <span class="tile" style="background: var(--tan-1)"><svg width="20" height="34" viewBox="0 0 20 34" aria-hidden="true"><rect x="7" y="0" width="6" height="9" rx="2" fill="#2f5f9e"/><rect x="3" y="8" width="14" height="26" rx="3" fill="#fff" fill-opacity=".92"/><rect x="5" y="17" width="10" height="8" rx="1" fill="#2f5f9e" fill-opacity=".6"/></svg></span>
+            <div class="body"><div class="brand">La Roche-Posay</div><div class="name">Pure Retinol Serum with Vitamin B3</div><div class="sub">Gradual-release retinol with niacinamide and hyaluronic acid, made for sensitive skin.</div></div>
+            <a class="get" href="https://www.amazon.com/dp/B07Z9Y4M3C" target="_blank" rel="noopener" aria-label="View La Roche-Posay Pure Retinol Serum with Vitamin B3 on Amazon">View</a>
+          </div>
+          <div class="row product">
+            <span class="tile" style="background: var(--tan-1)"><svg width="20" height="34" viewBox="0 0 20 34" aria-hidden="true"><rect x="5" y="0" width="10" height="8" rx="2" fill="#3a4a5c"/><rect x="2" y="8" width="16" height="26" rx="3" fill="#fff" fill-opacity=".92"/><rect x="5" y="16" width="10" height="2" rx="1" fill="#3a4a5c"/></svg></span>
+            <div class="body"><div class="brand">EltaMD</div><div class="name">UV Clear Face Sunscreen SPF 46</div><div class="sub">Zinc oxide with niacinamide, oil-free. Every morning while you use retinol.</div></div>
+            <a class="get" href="https://www.amazon.com/dp/B002MSN3QQ" target="_blank" rel="noopener" aria-label="View EltaMD UV Clear SPF 46 on Amazon">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- READY -->
+    <div id="stage-3" role="tabpanel" aria-labelledby="tab-3" data-stage-panel="3">
+      <div class="section" style="margin-top: 16px">
+        <div class="group">
+          <div class="stage-hero">
+            <span class="tile" style="background: #d99a8f"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3 L21 13 L31 13 L23 20 L26 31 L17 24 L8 31 L11 20 L3 13 L13 13 Z" fill="#fff" fill-opacity=".92"/></svg></span>
+            <div><h2>Ready for more</h2><span class="chip">After ~3 months, calm skin</span></div>
+          </div>
+          <div class="row"><div class="body"><div class="caption">This is you if</div><div class="title" style="font-size:16px; margin-top:2px">Nightly retinol feels easy and you want a stronger step.</div></div></div>
+          <div class="row"><div class="body"><div class="caption">How to use</div><div class="title" style="font-size:16px; margin-top:2px">Retinal is a step stronger than retinol. Go back to 2 nights a week when you switch, then build up again.</div></div></div>
+          <div class="row"><div class="body"><div class="caption">Prescription retinoids</div><div class="title" style="font-size:16px; margin-top:2px">Tretinoin, the one in the study, needs a dermatologist. Ask them, don't jump to it on your own.</div></div></div>
+        </div>
+      </div>
+      <div class="section" style="margin-top: 22px">
+        <div class="header">Retinal</div>
+        <div class="group">
+          <div class="row product">
+            <span class="tile" style="background: #f3d0c8"><svg width="20" height="34" viewBox="0 0 20 34" aria-hidden="true"><path d="M7 0 C4 -1 4 6 7 8 H13 C16 6 16 -1 13 0 Z" fill="#c76b7c"/><rect x="3" y="8" width="14" height="26" rx="3" fill="#fff" fill-opacity=".92"/><rect x="5" y="17" width="10" height="7" rx="1" fill="#c76b7c" fill-opacity=".7"/></svg></span>
+            <div class="body"><div class="brand">haruharu wonder <span class="badge">Main pick</span></div><div class="name">Rose PDRN Firming Serum with Retinal 0.1%</div><div class="sub">Retinal 0.1%, the next step up from retinol. For skin already used to nightly retinol.</div></div>
+            <a class="get" href="https://www.amazon.com/dp/B0G4ZQKHM3" target="_blank" rel="noopener" aria-label="View haruharu wonder Rose PDRN Firming Serum with Retinal 0.1% on Amazon">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-before">
+    <div class="header" id="h-before">Before you start</div>
+    <div class="group steps">
+      <div class="row"><span class="num">1</span><div class="body title">Pregnant, trying or breastfeeding: skip retinoids and ask your doctor.</div></div>
+      <div class="row"><span class="num">2</span><div class="body title">One new active at a time. Hold off on strong acids and scrubs for the first weeks.</div></div>
+      <div class="row"><span class="num">3</span><div class="body title">Stinging, redness or peeling: go back a step and use it less often.</div></div>
+      <div class="row"><span class="num">4</span><div class="body title">Sunscreen every morning, rainy days too.</div></div>
+    </div>
+  </section>
+
+  <p class="legal">General skincare information, not medical advice. Product details come from brand and retailer listings and can change, so check the label.</p>
+</main>
+
+
+<script>
+  (function () {
+    // segmented control: one stage visible at a time, deep-linkable as #stage-1..3
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.seg [role="tab"]'));
+    var panels = Array.prototype.slice.call(document.querySelectorAll('[data-stage-panel]'));
+    var thumb = document.getElementById('seg-thumb');
+    function show(n, focus) {
+      n = String(n);
+      tabs.forEach(function (t) {
+        var on = t.getAttribute('data-stage') === n;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        if (on && focus) t.focus();
+      });
+      panels.forEach(function (p) { p.hidden = p.getAttribute('data-stage-panel') !== n; });
+      thumb.style.transform = 'translateX(' + (Number(n) - 1) * 100 + '%)';
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () {
+        var n = t.getAttribute('data-stage');
+        show(n);
+        if (history.replaceState) history.replaceState(null, '', '#stage-' + n);
+      });
+      t.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        var j = (i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length;
+        show(tabs[j].getAttribute('data-stage'), true);
+      });
+    });
+    function fromHash() {
+      var m = /^#stage-([123])$/.exec(location.hash);
+      show(m ? m[1] : 1);
+    }
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
+
+    // nav bar: small title appears once the large title is scrolled away
+    var bar = document.getElementById('navbar');
+    var large = document.getElementById('large-title');
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        bar.classList.toggle('scrolled', !es[0].isIntersecting);
+      }, { rootMargin: '-44px 0px 0px 0px' }).observe(large);
+    }
+  })();
+</script>
+</body>
+</html>
